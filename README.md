@@ -138,6 +138,16 @@ python main.py --phase test \
 
 ### Citation
 ```
+@ARTICLE{11523553,
+  author={Deng, Kai and Wei, Siyuan and Hu, Xiangyun and Lei, Lizhen and Xiong, Yibing and Liang, Aokun},
+  journal={IEEE Transactions on Geoscience and Remote Sensing}, 
+  title={ChangeFine: Fine-Grained Change Detection From Remote-Sensing Imagery Based on Contrastive Prompt Learning With SAM-CLIP}, 
+  year={2026},
+  volume={64},
+  number={},
+  pages={5625216-5625216},
+  keywords={Signal detection;Modeling;Remote sensing;Modules (abstract algebra);Bismuth;Business intelligence;Decoding;Learning (artificial intelligence);Pixel;Visualization;Change detection (CD);contrast learning;multimodal feature fusion;prompt learning},
+  doi={10.1109/TGRS.2026.3694685}}
 
 ```
 
